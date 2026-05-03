@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment Successful</title>
+<script src="paymentsuccess.js" defer></script>
+
+<style>
+body {
+    margin:0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #e6f2ff, #ffffff);
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    border-radius: 20px;
+    width: 420px;
+    padding: 30px;
+
+    background-color: white;
+    box-shadow: 4px 4px 15px rgba(44, 175, 24, 0.2);
+}
+
+h1 { color: green; }
+
+/* Ticket Table */
+.ticket {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.ticket-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ticket-table th {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    font-size: 18px;
+}
+
+.ticket-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+/* Message */
+.message {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* Button */
+button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Print style */
+@media print {
+    button {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    #container {
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section id="container">
+
+    <img src="https://cdn-icons-png.flaticon.com/512/845/845646.png" width="100">
+
+    <h1>Payment Successful</h1>
+    <h2>Your ticket is booked</h2>
+
+    <!-- Ticket Table -->
+    <div class="ticket">
+        <table class="ticket-table">
+
+            <tr>
+                <th colspan="2">✈️ SkyLoop AirLines Ticket</th>
+            </tr>
+
+            <tr>
+                <td><strong>Name</strong></td>
+                <td id="name"></td>
+            </tr>
+
+            <tr>
+                <td><strong>From</strong></td>
+                <td id="from"></td>
+            </tr>
+
+            <tr>
+                <td><strong>To</strong></td>
+                <td id="to"></td>
+            </tr>
+
+            <tr>
+                <td><strong>Date</strong></td>
+                <td id="date"></td>
+            </tr>
+
+            <tr>
+                <td><strong>Transaction ID</strong></td>
+                <td id="tnx"></td>
+            </tr>
+
+        </table>
+    </div>
+
+    <!-- Message -->
+    <p class="message">
+        Thank you for booking with <strong>SkyLoop AirLines</strong> ✈️<br>
+        We wish you a safe and pleasant journey.<br>
+        Have a great trip!
+    </p>
+
+    <button onclick="downloadTicket()">Download Ticket</button>
+
+</section>
+
+</body>
+</html>

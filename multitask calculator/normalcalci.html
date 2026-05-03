@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Normal Calculator</title>
+<script src="normalcalci.js" defer></script>
+
+<style>
+body {
+  background: #f4f6f8;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* Container */
+#normalcalculator {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  margin-top: 40px;
+}
+
+/* Heading */
+h1 {
+  font-size: 28px;
+  text-align: center;
+  color: #333;
+}
+
+/* Input display (same class: in) */
+.in {
+  width: 320px;   /* reduced from 900px */
+  height: 70px;   /* reduced from 400px */
+  border-radius: 12px;
+  border: none;
+  background-color: #111;
+  font-size: 22px;
+  color: white;
+  padding: 10px;
+}
+
+/* Keyboard (same class) */
+.keyboard {
+  width: 320px;  /* reduced from 700px */
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 15px;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border: none; /* removed harsh border */
+}
+
+/* Buttons */
+button {
+  height: 50px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  background: #e0e0e0;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Hover */
+button:hover {
+  background: #d5d5d5;
+  transform: translateY(-2px);
+}
+
+/* Special buttons (using SAME ids) */
+#b15 {
+  background: #4CAF50;
+  color: white;
+}
+
+#b16 {
+  background: #f44336;
+  color: white;
+}
+</style>
+
+</head>
+
+<body>
+
+<section id="normalcalculator">
+  <h1>Normal Calculator</h1>
+
+  <input id="input" class="in" type="text" placeholder="Enter values">
+
+  <div class="keyboard">
+    <button id="b1" type="button">+</button>
+    <button id="b2" type="button">-</button>
+    <button id="b3" type="button">*</button>
+    <button id="b4" type="button">/</button>
+
+    <button id="b5" type="button">1</button>
+    <button id="b6" type="button">2</button>
+    <button id="b7" type="button">3</button>
+    <button id="b8" type="button">4</button>
+
+    <button id="b9" type="button">5</button>
+    <button id="b10" type="button">6</button>
+    <button id="b11" type="button">7</button>
+    <button id="b12" type="button">8</button>
+
+    <button id="b13" type="button">9</button>
+    <button id="b14" type="button">0</button>  
+
+    <button id="b15" type="button">Result</button>    
+    <button id="b16" type="button">Clear</button>         
+  </div>
+</section>
+
+</body>
+</html>

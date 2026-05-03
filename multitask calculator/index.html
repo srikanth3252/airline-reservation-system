@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multitask Calculator</title>
+
+<style>
+body {
+  background: #f4f6f8;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  font-size: 36px;
+  margin-top: 40px;
+  color: #333;
+}
+
+/* Sub heading */
+p {
+  text-align: center;
+  color: #666;
+  margin-top: -10px;
+}
+
+/* Container */
+.flex {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+/* Buttons */
+button {
+  width: 180px;
+  height: 50px;
+  border-radius: 12px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Hover effect */
+button:hover {
+  background: #45a049;
+  transform: translateY(-3px);
+}
+</style>
+</head>
+
+<body>
+
+<h1>Multitask Calculator</h1>
+<p>Select a calculator to continue</p>
+
+<nav class="flex">
+  <a href="normalcalci.html">
+    <button>Normal Calculator</button>
+  </a>
+
+  <a href="binomialcalci.html">
+    <button>Binomial Calculator</button>
+  </a>   
+
+  <a href="interestcalci.html">
+    <button>Interest Calculator</button>
+  </a>
+
+  <a href="datecalci.html">
+    <button>Date Calculator</button>
+  </a>
+</nav>
+
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interest Calculator</title>
+<script src="intersetcalci.js" defer></script>
+
+<style>
+body {
+  margin: 0;
+  background: #dcdcdc;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Card */
+#interestcalci {
+  background: #eeeeee;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Inputs */
+.in1, .in2, .in3, .in4 {
+  width: 250px;
+  height: 35px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+/* Output */
+.output {
+  width: 260px;
+  height: 60px;
+  background: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+/* Keypad */
+.keyboard {
+  display: grid;
+  grid-template-columns: repeat(4, 80px);
+  gap: 12px;
+}
+
+/* Buttons */
+button {
+  height: 60px;
+  border-radius: 15px;
+  border: none;
+  background: #cfcfcf;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #bfbfbf;
+}
+
+/* Special buttons */
+#b11 {
+  background: #4CAF50;
+  color: white;
+}
+
+#b12 {
+  background: #f44336;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<section id="interestcalci">
+
+  <input class="in1" placeholder="Principal Amount">
+  <input type="date" class="in2">
+  <input type="date" class="in3">
+  <input class="in4" placeholder="Interest per month">
+
+  <div class="output"></div>
+
+  <div class="keyboard">
+    <button id="b1">1</button>
+    <button id="b2">2</button>
+    <button id="b3">3</button>
+    <button id="b4">4</button>
+
+    <button id="b5">5</button>
+    <button id="b6">6</button>
+    <button id="b7">7</button>
+    <button id="b8">8</button>
+
+    <button id="b9">9</button>
+    <button id="b10">0</button>
+    <button id="b11">Result</button>
+    <button id="b12">Clear</button>
+  </div>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passenger Details</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #e6f2ff, #ffffff);
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+
+            border-radius: 20px;
+            padding: 30px;
+            background-color: white;
+            width: 400px;
+            box-shadow: 5px 4px 12px rgba(0,0,0,0.2);
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .label {
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .input-box {
+            border-radius: 10px;
+            width: 100%;
+            height: 35px;
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        .input-box:hover 
+        {
+            outline: none;
+            background-color: #e0f0ff;
+        }
+
+        .gender-group 
+        {
+            display: flex;
+            flex-direction: row;
+            gap: 15px;
+            align-items: center;
+            font-size: 14px;
+        }
+
+        button 
+        {
+            border-radius: 20px;
+            width: 220px;
+            height: 35px;
+            align-self: center;
+
+            font-size: 15px;
+            font-weight: bold;
+
+            color: white;
+            background-color: blue;
+            border: none;
+        }
+
+        button:hover 
+        {
+            background-color: #4da6ff;
+            cursor: pointer;
+        }
+
+        h1 
+        {
+            text-align: center;
+            font-size: 24px;
+            margin: 0;
+        }
+
+        p 
+        {
+            line-height: 50px;
+            text-align: center;
+            font-size: 14px;
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="container">
+        
+        <div>
+            <h1>Welcome to SkyLoop AirLines.</h1>
+            <p>Book your tickets with us.</p>
+            <p style="text-decoration: underline; line-height: 0px;">Enter your details.</p>
+        </div>
+
+        <div class="input-group">
+            <label class="label">Full Name</label>
+            <input required class="input-box" type="text" id="name" placeholder="Enter full name">
+        </div>
+
+        <div class="input-group">
+            <label class="label">Email</label>
+            <input id="email" required class="input-box" type="email" placeholder="Enter email">
+        </div>
+
+        <div class="input-group">
+            <label class="label">Mobile Number</label>
+            <input id="number" required class="input-box" type="tel" placeholder="Enter mobile number">
+        </div>
+
+        <div class="input-group">
+            <label class="label">Age</label>
+            <input id="age" required class="input-box" type="number" placeholder="Enter age">
+        </div>
+
+        <div class="input-group">
+            <label required class="label" class="gender-group">Gender</label>
+            <div class="gender-group">
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+                <input type="radio" name="gender"> Others
+            </div>
+        </div>
+
+        <button type="button" id="button">Continue to Payment →</button>
+
+        <script>
+
+             
+             let btn=document.getElementById("button");
+              
+                btn.addEventListener("click",()=>{
+                    const names=document.getElementById("name").value;
+                    const email=document.getElementById("email").value;
+                    const number=document.getElementById("number").value;
+                    const age=document.getElementById("age").value;
+                    const gender = document.querySelector('input[name="gender"]:checked');
+
+                    if(!names ||!email || !number || !age ||!gender)
+                    {
+                          alert("Please fill all details before going to payment");
+                          return;
+                    }
+                    else if(number.length!=10)
+                    {
+                        alert("enter the valid mobile number");
+                          return;
+                    }
+                    else
+                    {
+                         let name = document.getElementById("name").value;
+                          localStorage.setItem("name", name);
+           
+                        window.location.href="paymentspage.html"
+                    }
+                });
+        </script>
+        
+       
+
+    </section>
+</body>
+</html>

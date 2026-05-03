@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Binomial Calculator</title>
+<script src="binomialcalci.js" defer></script>
+
+<style>
+body {
+  margin: 0;
+  background: #f4f6f8;   /* changed from dark grey */
+  font-family: Arial, sans-serif;
+}
+
+/* Container */
+#binomialcalci {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  margin-top: 40px;
+}
+
+/* Heading */
+h1 {
+  font-size: 28px;
+  color: #333;
+  text-align: center;
+}
+
+/* Input group */
+.input-group {
+  font-size: 16px;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Inputs */
+.in1, .in2 {
+  width: 250px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 5px;
+  font-size: 16px;
+}
+
+/* Output box */
+.output {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 22px;
+  width: 300px;
+  height: 80px;
+  border-radius: 10px;
+  background-color: #111;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Keyboard */
+.keyboard {
+  width: 320px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 15px;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border: none;
+}
+
+/* Buttons */
+button {
+  height: 50px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  background: #e0e0e0;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Hover */
+button:hover {
+  background: #d5d5d5;
+  transform: translateY(-2px);
+}
+
+/* Special buttons */
+#b11 {
+  background: #4CAF50;
+  color: white;
+}
+
+#b12 {
+  background: #f44336;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<section id="binomialcalci">
+  <h1>Binomial Calculator</h1>
+
+  <div class="input-group">
+    <label>Total items (n)</label>
+    <input id="input1" class="in1" type="number" placeholder="Enter n value">
+  </div>
+
+  <div class="input-group">
+    <label>Items to choose (r)</label>
+    <input id="input2" class="in2" type="number" placeholder="Enter r value">
+  </div>
+
+  <div class="output"></div>
+
+  <div class="keyboard">
+    <button id="b1">1</button>
+    <button id="b2">2</button>
+    <button id="b3">3</button>
+    <button id="b4">4</button>
+
+    <button id="b5">5</button>
+    <button id="b6">6</button>
+    <button id="b7">7</button>
+    <button id="b8">8</button>
+
+    <button id="b9">9</button>
+    <button id="b10">0</button>
+
+    <button id="b11">Result</button>
+    <button id="b12">Clear</button>
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Date Calculator</title>
+<script src="datecalci.js" defer></script>
+
+<style>
+body {
+  margin: 0;
+  background: #f4f6f8;   /* consistent with other pages */
+  font-family: Arial, sans-serif;
+}
+
+/* Container */
+#datecalci {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  margin-top: 40px;
+}
+
+/* Heading */
+h1 {
+  font-size: 28px;
+  color: #333;
+  text-align: center;
+}
+
+/* Labels */
+.l1, .l2 {
+  font-size: 16px;
+  color: #333;
+}
+
+/* Inputs */
+.in1, .in2 {
+  width: 250px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 5px;
+  font-size: 16px;
+  text-align: center;
+}
+
+/* Input container spacing */
+.input, #datecalci > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+}
+
+/* Output box */
+.output {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 22px;
+  width: 300px;
+  height: 80px;
+  border-radius: 10px;
+  background-color: #111;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Buttons container */
+.keyboard {
+  width: 320px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* two columns */
+  gap: 10px;
+  padding: 15px;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+button {
+  width: 100%;            /* fill each column */
+  height: 50px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  background: #e0e0e0;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Hover */
+button:hover {
+  background: #d5d5d5;
+  transform: translateY(-2px);
+}
+
+/* Special buttons */
+#b1 {
+  background: #4CAF50;
+  color: white;
+}
+
+#b2 {
+  background: #f44336;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<section id="datecalci">
+  <h1>Date Calculator</h1>
+
+  <div class="input">
+    <label class="l1">Past Date</label>
+    <input type="date" class="in1" name="past date">
+  </div>
+
+  <div>
+    <label class="l2">Present Date</label>
+    <input type="date" class="in2" name="present date">
+  </div>
+
+  <div class="output"></div>
+
+  <div class="keyboard">
+    <button id="b1" type="button">Result</button>
+    <button id="b2" type="button">Clear</button>
+  </div>
+
+</section>
+
+</body>
+</html>
